@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Pengaturan tampilan untuk HP dan komputer -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Undangan Pernikahan</title>
+
+    <style>
+
+        /* =====================================
+           1. CSS DASAR WEBSITE
+        ===================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            /* Background utama dari folder lokal */
+            background-image: url("body.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Setiap section dianggap satu halaman */
+        section {
+            min-height: 100vh;
+            position: relative;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px 20px;
+            overflow: hidden;
+        }
+
+        /* Video background setiap section */
+        .bg-video {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            top: 0;
+            left: 0;
+            z-index: -2;
+        }
+
+        /* Lapisan transparan di atas video */
+        .overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba;
+            z-index: -1;
+        }
+
+        /* Konten section */
+        .content {
+            width: 100%;
+            max-width: 600px;
+            padding: 25px;
+
+            text-align: center;
+
+            background: rgba(255,255,255,0.8);
+            border-radius: 10px;
+        }
+
+        /* Tombol umum */
+        button {
+            padding: 12px 20px;
+            cursor: pointer;
+            border: 1px solid #555;
+            border-radius: 5px;
+            background: white;
+        }
+
+        /* Input form */
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        /* Form RSVP */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+        }
+
+        /* Tombol musik */
+        #musicButton {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            padding: 8px;
+        }
+
+        #musicButton img {
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Responsif untuk layar HP */
+        @media (max-width: 600px) {
+            .content {
+                padding: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- =====================================
+         AUDIO MUSIK BACKGROUND
+    ===================================== -->
+
+    <audio id="music" loop>
+        <source src="perang.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" type="button">
+        <img
+            id="musicIcon"
+            src="icons/music-off.svg"
+            alt="Musik"
+        >
+    </button>
+
+
+    <!-- =====================================
+         SECTION 1: COVER
+         Halaman pertama undangan
+    ===================================== -->
+
+    <section id="cover">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="undangan.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class=>
+
+            <p></p>
+
+            <h1></h1>
+
+            <p></p>
+
+            <h2=</h2>
+
+            
+            
+        
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SECTION 2: OPENING
+         Pembukaan dan salam
+    ===================================== -->
+
+    <section id="opening">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="2.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class=>
+
+            <h2></h2>
+
+            <p>
+        
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SECTION 3: NAMA PENGANTIN
+         Informasi kedua mempelai
+    ===================================== -->
+
+    <section id="pengantin">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="3.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class=>
+
+            <p></p>
+
+            <h2></h2>
+
+            <p>
+      
+            </p>
+
+            <h1></h1>
+
+            <p></p>
+
+            <h2</h2>
+
+            <p>
+            
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SECTION 4: INFORMASI TANGGAL
+         Tanggal dan countdown acara
+    ===================================== -->
+
+    <section id="tanggal">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="4.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class=>
+
+            <h2></h2>
+
+            <p></p>
+
+            <p></p>
+
+            <h3></h3>
+
+            <div id=>
+                
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SECTION 5: TEMPAT ACARA
+         Alamat dan Google Maps
+    ===================================== -->
+
+    <section id="tempat">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="5.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class=>
+
+            <h2></h2>
+
+            <h3></h3>
+
+            <p>
+              
+            </p>
+
+            <a
+                
+            >
+                
+                    
+                </>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SECTION 6: CLOSING
+         Penutup undangan
+    ===================================== -->
+
+      <section id="closing">
+
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="6.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class=>
+
+            <h2></h2>
+
+            <p>
+  
+            </p>
+
+            <h3>
+        
+            </h3>
+
+            <h2></h2>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         JAVASCRIPT
+         Semua fungsi website ditulis di sini
+    ===================================== -->
+
+    <script>
+
+        /* =====================================
+           1. NAMA TAMU OTOMATIS
+           Contoh URL: index.html?to=Anisa
+        ===================================== */
+
+        const urlParams = new URLSearchParams(
+            window.location.search
+        );
+
+        const guest = urlParams.get("to");
+
+        const guestName = document.getElementById("guestName");
+
+        const rsvpName = document.getElementById("rsvpName");
+
+        if (guest && guest.trim() !== "") {
+
+            guestName.textContent = guest.trim();
+
+            rsvpName.value = guest.trim();
+
+        }
+
+
+        /* =====================================
+           2. TOMBOL BUKA UNDANGAN
+        ===================================== */
+
+        document
+            .getElementById("openInvitation")
+            .addEventListener("click", function () {
+
+                document
+                    .getElementById("opening")
+                    .scrollIntoView({
+                        behavior: "smooth"
+                    });
+
+            });
+
+
+        /* =====================================
+           3. COUNTDOWN ACARA
+           Ubah tanggal sesuai acara
+        ===================================== */
+
+        const tanggalAcara = new Date(
+            "2027-06-20T09:00:00+07:00"
+        ).getTime();
+
+        function hitungMundur() {
+
+            const sekarang = new Date().getTime();
+
+            const selisih = tanggalAcara - sekarang;
+
+            const countdown = document.getElementById(
+                "countdown"
+            );
+
+            // Jika acara sudah selesai
+            if (selisih < 0) {
+
+                countdown.textContent = "acara telah selesai";
+
+                return;
+
+            }
+
+            const hari = Math.floor(
+                selisih / (1000 * 60 * 60 * 24)
+            );
+
+            const jam = Math.floor(
+                (selisih % (1000 * 60 * 60 * 24)) /
+                (1000 * 60 * 60)
+            );
+
+            const menit = Math.floor(
+                (selisih % (1000 * 60 * 60)) /
+                (1000 * 60)
+            );
+
+            const detik = Math.floor(
+                (selisih % (1000 * 60)) / 1000
+            );
+
+            countdown.textContent =
+                hari + " Hari " +
+                jam + " Jam " +
+                menit + " Menit " +
+                detik + " Detik";
+
+        }
+
+        hitungMundur();
+
+        setInterval(hitungMundur, 1000);
+
+
+        /* =====================================
+           4. MUSIK BACKGROUND
+        ===================================== */
+
+        const music = document.getElementById("music");
+
+        const musicButton = document.getElementById(
+            "musicButton"
+        );
+
+        const musicIcon = document.getElementById(
+            "musicIcon"
+        );
+
+        musicButton.addEventListener("click", async function () {
+
+            if (music.paused) {
+
+                try {
+
+                    await music.play();
+
+                    musicIcon.src = "icons/music-on.svg";
+
+                } catch (error) {
+
+                    console.log("Musik gagal diputar", error);
+
+                }
+
+            } else {
+
+                music.pause();
+
+                musicIcon.src = "icons/music-off.svg";
+
+            }
+
+        });
+
+
+        /* =====================================
+           5. RSVP GOOGLE APPS SCRIPT
+           
+           Masukkan URL Web App Google Apps Script
+           pada bagian GOOGLE_SCRIPT_URL.
+        ===================================== */
+
+        const GOOGLE_SCRIPT_URL =
+            "MASUKKAN_URL_GOOGLE_APPS_SCRIPT";
+
+        const form = document.getElementById("rsvpForm");
+
+        form.addEventListener("submit", async function (event) {
+
+            event.preventDefault();
+
+            const data = new FormData(form);
+
+            const dataRSVP = Object.fromEntries(
+                data.entries()
+            );
+
+            if (
+                GOOGLE_SCRIPT_URL ===
+                "MASUKKAN_URL_GOOGLE_APPS_SCRIPT"
+            ) {
+
+                console.log(dataRSVP);
+
+                document.getElementById(
+                    "rsvpMessage"
+                ).textContent =
+                    "Form siap. Hubungkan Google Apps Script terlebih dahulu.";
+
+                return;
+
+            }
+
+            try {
+
+                await fetch(GOOGLE_SCRIPT_URL, {
+
+                    method: "POST",
+
+                    mode: "no-cors",
+
+                    body: new URLSearchParams(dataRSVP)
+
+                });
+
+                document.getElementById(
+                    "rsvpMessage"
+                ).textContent =
+                    "Permintaan RSVP telah dikirim. Periksa spreadsheet untuk memastikan data tersimpan.";
+
+                form.reset();
+
+                if (guest && guest.trim() !== "") {
+                    rsvpName.value = guest.trim();
+                }
+
+            } catch (error) {
+
+                console.error(error);
+
+                document.getElementById(
+                    "rsvpMessage"
+                ).textContent =
+                    "Terjadi kesalahan saat mengirim RSVP.";
+
+            }
+
+        });
+
+
+        /* =====================================
+           6. SALIN NOMOR REKENING
+        ===================================== */
+
+        document
+            .getElementById("copyRekening")
+            .addEventListener("click", async function () {
+
+                const rekening = document.getElementById(
+                    "rekening"
+                ).textContent;
+
+                try {
+
+                    await navigator.clipboard.writeText(
+                        rekening
+                    );
+
+                    document.getElementById(
+                        "copyMessage"
+                    ).textContent =
+                        "Nomor rekening berhasil disalin.";
+
+                } catch (error) {
+
+                    document.getElementById(
+                        "copyMessage"
+                    ).textContent =
+                        "Silakan salin nomor rekening secara manual.";
+
+                }
+
+            });
+
+    </script>
+
+</body>
+</html>
